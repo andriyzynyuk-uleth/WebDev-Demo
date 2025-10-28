@@ -1,3 +1,13 @@
+* {
+    box-sizing: border-box;
+}
+body, html {
+    min-height: 100vh;
+    margin: 0;
+}
+img {
+    max-width: 100%;
+}
 body {
     background-color: grey;
     font-family: "IBM Plex Mono";
@@ -18,6 +28,7 @@ body {
 
 .people {
     background-color: darkgray;
+    padding: 50px
 }
 
 h1 {
@@ -38,4 +49,39 @@ p {
     font-family: "IBM Plex Mono", monospace;
     font-weight: 600;
     font-style: normal;
+}
+
+.logo {
+    text-decoration: none;
+    color: black;
+}
+.logo-small{
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 26px;
+    font-weight: semibold;
+}
+.logo-large{
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 83px;
+    font-weight: 600;
+}
+.item-btn{
+    background-color: black;
+    color:white;
+    padding: 8px 30px;
+    display:inline-block;
+    border-radius: 5px;
+    border-style: none;
+    transition: background-color 0.3s;
+}
+.item-btn:hover{
+    background-color: rgb(46, 46, 46);
+    color:white;
+    cursor: pointer;
+}
+.items{
+    background-color: azure;
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
 }

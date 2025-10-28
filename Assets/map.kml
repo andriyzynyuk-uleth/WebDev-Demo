@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Untitled map</name>
+	<gx:CascadingStyle kml:id="__managed_style_27AE30E7DD3B613BD63F">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1C17E0B9063B613BD63F">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0F9BCCE9E63B613BD63F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1C17E0B9063B613BD63F</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_27AE30E7DD3B613BD63F</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0ECF2050223ADB41EC66">
+		<name>Home</name>
+		<LookAt>
+			<longitude>-112.8333028698319</longitude>
+			<latitude>49.67739430907859</latitude>
+			<altitude>905.5321449192519</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>4974.403816871345</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F9BCCE9E63B613BD63F</styleUrl>
+		<Point>
+			<coordinates>-112.8291497721387,49.68163968969005,906.4078188913572</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01300B8BB33ADB42A11F">
+		<name>Uni</name>
+		<LookAt>
+			<longitude>-112.8488794578793</longitude>
+			<latitude>49.68178423450576</latitude>
+			<altitude>841.7232228809935</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>10836.57866575755</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F9BCCE9E63B613BD63F</styleUrl>
+		<Point>
+			<coordinates>-112.8615128170671,49.67740513717315,894.97213082753</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>
