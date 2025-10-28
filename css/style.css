@@ -1,0 +1,41 @@
+body {
+    background-color: grey;
+    font-family: "IBM Plex Mono";
+}
+
+.frame {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.rectangle {
+    width: 10%;
+    height: 10%;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.people {
+    background-color: darkgray;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: semibold;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: semibold;
+}
+
+p {
+    font-size: 16px;
+}
+
+.ibm-plex-mono-semibold {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+}
