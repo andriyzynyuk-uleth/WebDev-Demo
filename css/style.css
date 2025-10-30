@@ -28,7 +28,15 @@ body {
 
 .people {
     background-color: darkgray;
-    padding: 50px
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.people div {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 h1 {
@@ -54,16 +62,19 @@ p {
 .logo {
     text-decoration: none;
     color: black;
+    display: flex;
+    align-items: center;
 }
 .logo-small{
     font-family: "IBM Plex Mono", monospace;
     font-size: 26px;
     font-weight: semibold;
+    text-align: right;
 }
 .logo-large{
     font-family: "IBM Plex Mono", monospace;
     font-size: 83px;
-    font-weight: 600;
+    font-weight: 600;   
 }
 .item-btn{
     background-color: black;
@@ -84,4 +95,37 @@ p {
     padding: 50px;
     max-width: 1200px;
     margin: auto;
+}
+.item{
+    display: grid;
+    grid-template-columns: 6fr 3fr;;
+}
+.places {
+    background-color: lightgray;
+    padding: 50px;
+}
+.sounds {
+    background-color: silver;
+    display: flex;
+    gap: 20px;
+}
+.sounds-wrapper {
+    background-color: silver;
+    padding: 50px;
+}
+.sound {
+    display: grid;
+    background-color: white;
+}
+
+.wrapper {
+    background-color: darkgray;
+    padding: 50px;
+}
+.nav {
+    padding: 30px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
 }

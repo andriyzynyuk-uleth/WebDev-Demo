@@ -16,44 +16,59 @@
     <div class="landing-page">
       <header class="frame">
                 <a href="index.html" class="logo">
-                  <span class="logo-small">Museum of <span>
+                  <span class="logo-small">Museum of<span>
                   <span class="logo-large">ME</span></a>
-                <h2>Stats</h2>
-                <h2>Logs</h2>
-                <h2>Archive</h2>
+                <nav class="nav">
+                  <h2>Stats</h2>
+                  <h2>Logs</h2>
+                  <h2>Archive</h2>
+                </nav>
         </header>
       </div>
       <div class="items">
         <h1>Frequently Used Items</h1>
-        <model-viewer src="Assets/slippers.glb" camera-controls touch-action="pan-y"></model-viewer>
-        <button class="item-btn">button</button>
+        <div class="item">
+          <model-viewer src="Assets/slippers.glb" camera-controls touch-action="pan-y"></model-viewer>
+          <button class="item-btn">button</button>
+        </div>
       </div>
-      <div class="people">
+      <div class="wrapper">
         <h1>People I see</h1>
-        <img class="rectangle" src="images/max.png" />
-        <div>Max</div>
-        <img class="rectangle" src="images/tijmen.png" />
-        <div>Tijmen</div>
-        <img class="rectangle" src="images/ronan.png" />
-        <div>Ronan</div>
+      <div class="people">
+        <div class="rectangle">
+          <img src="images/max.png" />
+          <h2>Max</h2>
+        </div>
+        <div class="rectangle">
+          <img src="images/tijmen.png" />
+          <h2>Tijmen</h2>
+        </div>
+        <div class="rectangle">
+          <img src="images/ronan.png" />
+          <h2>Ronan</h2>
+        </div>
+      </div>
       </div>
       <div class="places">
-        <div>Places I Am</div>
-        <div class="embed-map-fixed"><div class="embed-map-container"><iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=600&height=400&hl=en&q=university%20of%20lethbridge&t=&z=14&ie=UTF8&iwloc=B&output=embed"></iframe><a href="https://sprunkiretake.net" style="font-size:2px!important;color:gray!important;position:absolute;bottom:0;left:0;z-index:1;max-height:1px;overflow:hidden">sprunki retake</a></div><style>.embed-map-fixed{position:relative;text-align:right;width:600px;height:400px;}.embed-map-container{overflow:hidden;background:none!important;width:600px;height:400px;}.embed-map-frame{width:600px!important;height:400px!important;}</style></div>
+        <h1>Places I Am</h1>
+        <div class="embed-map-fixed"><div class="embed-map-container"><iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=600&height=400&hl=en&q=university%20of%20lethbridge&t=&z=14&ie=UTF8&iwloc=B&output=embed"></iframe><a href="https://sprunkiretake.net" style="font-size:2px!important;color:gray!important;position:absolute;bottom:0;left:0;z-index:1;max-height:1px;overflow:hidden">sprunki retake</a></div><style>.embed-map-fixed{position:relative;text-align:right;width:600px;height:400px;}.embed-map-container{overflow:hidden;background:none!important;width:600px;height:400px;}.embed-map-frame{width:600px!important;height:600px!important;}</style></div>
       </div>
-      <div>Things I Hear</div>
-      <div>
-        <div>recorded on 09/10/25</div>
-        <div>“How did you sleep?”</div>
-        <audio controls src="Assets/cat_meow.mp3">  </audio>
-      </div>
-      <div>
-        <div>recorded on 09/10/25</div>
-        <div>“Good Morning”</div>
-      </div>
-      <div>
-        <div>recorded on 09/10/25</div>
-        <div>“See you later”</div>
+      <div class="sounds-wrapper">
+      <h1>Things I Hear</h1>
+      <div class="sounds">
+        <div class="sound">
+          <div>recorded on 09/10/25</div>
+          <div>“How did you sleep?”</div>
+          <audio controls src="Assets/cat_meow.mp3">  </audio>
+        </div>
+        <div class="sound">
+          <div>recorded on 09/10/25</div>
+          <div>“Good Morning”</div>
+        </div>
+        <div class="sound">
+          <div>recorded on 09/10/25</div>
+          <div>“See you later”</div>
+        </div>
       </div>
       </div>
     </div>
