@@ -19,17 +19,23 @@
                   <span class="logo-small">Museum of<span>
                   <span class="logo-large">ME</span></a>
                 <nav class="nav">
-                  <h2>Stats</h2>
-                  <h2>Logs</h2>
-                  <h2>Archive</h2>
+                  <a href="stats.html" class="stats" style="text-decoration: none; color: black;"><h2>Stats</h2></a>
+                  <a href="logs.html" class="logs" style="text-decoration: none; color: black;"><h2>Logs</h2></a>
+                  <a href="archive.html" class="archive" style="text-decoration: none; color: black;"><h2>Archive</h2></a>
                 </nav>
         </header>
       </div>
       <div class="items">
         <h1>Frequently Used Items</h1>
         <div class="item">
-          <model-viewer src="Assets/slippers.glb" camera-controls touch-action="pan-y"></model-viewer>
-          <button class="item-btn">button</button>
+          <!--I could not get the 3d app to scan the items properly, even though I tried multiple times.
+           I used a free 3d model of a mouse here instead that I found online.
+           seems like the texture is all white though.-->
+          <model-viewer src="Assets/logitech_g502_x_lightspeed.glb" camera-controls touch-action="pan-y" style="background-color: black;"></model-viewer>
+          <div class="item-info">
+            <p>Logitech Gaming Mouse. Used often for gaming, and general computer applications.</p>
+            <button class="item-btn">button</button>
+          </div>
         </div>
       </div>
       <div class="wrapper">
@@ -38,14 +44,23 @@
         <div class="rectangle">
           <img src="images/max.png" />
           <h2>Max</h2>
+          <div class="freq-bar" aria-hidden="true" title="Frequency: 70%">
+            <div class="freq-fill" style="width:70%"></div>
+          </div>
         </div>
         <div class="rectangle">
           <img src="images/tijmen.png" />
           <h2>Tijmen</h2>
+          <div class="freq-bar" aria-hidden="true" title="Frequency: 40%">
+            <div class="freq-fill" style="width:40%"></div>
+          </div>
         </div>
         <div class="rectangle">
           <img src="images/ronan.png" />
           <h2>Ronan</h2>
+          <div class="freq-bar" aria-hidden="true" title="Frequency: 90%">
+            <div class="freq-fill" style="width:90%"></div>
+          </div>
         </div>
       </div>
       </div>
@@ -57,17 +72,28 @@
       <h1>Things I Hear</h1>
       <div class="sounds">
         <div class="sound">
-          <div>recorded on 09/10/25</div>
-          <div>“How did you sleep?”</div>
-          <audio controls src="Assets/cat_meow.mp3">  </audio>
+          <img src="images/engine.png"/>
+          <audio controls src="Assets/engine.mp3"></audio>
+          <div class="sound-info">
+            <div class="sound-date">recorded on 09/10/25</div>
+            <div class="sound-text">Car Engine</div>
+          </div>
         </div>
         <div class="sound">
-          <div>recorded on 09/10/25</div>
-          <div>“Good Morning”</div>
+          <img src="images/notification.png"/>
+          <audio controls src="Assets/notification.mp3"></audio>
+          <div class="sound-info">
+            <div class="sound-date">recorded on 09/10/25</div>
+            <div class="sound-text">Phone Notification</div>
+          </div>
         </div>
         <div class="sound">
-          <div>recorded on 09/10/25</div>
-          <div>“See you later”</div>
+          <img src="images/typing_waveform.png"/>
+          <audio controls src="Assets/typing.mp3"></audio>
+          <div class="sound-info">
+            <div class="sound-date">recorded on 09/10/25</div>
+            <div class="sound-text">Keyboard Typing</div>
+          </div>
         </div>
       </div>
       </div>
